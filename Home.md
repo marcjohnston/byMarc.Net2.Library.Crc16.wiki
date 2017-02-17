@@ -1,0 +1,1 @@
+.NET 2 framework library for computing Cyclic Redundancy Check codes.
