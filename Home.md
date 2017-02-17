@@ -1,1 +1,7 @@
-.NET 2 framework library for computing Cyclic Redundancy Check codes.
+Please see the documentation located here:  
+[MSDN Documentation](https://marcjohnston.github.io/byMarc.Net2.Library.Crc/ )
+
+Feel free to submit issues and bugs into the Issue tracker.
+
+Contact:  
+marc-johnston@outlook.com
